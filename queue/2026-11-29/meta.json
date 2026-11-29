@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "type": "authority",
+  "format": "process",
+  "subject": "Web design",
+  "topic": "Web design",
+  "hook_style": "bold_claim",
+  "label": "LAYOUT HIERARCHY",
+  "caption_ig": "If your website isn't converting, don't rewrite your copy just yet. Check your visual hierarchy. When headlines, buttons, and sections share identical spacing, visitors get confused and leave. Keep section margins consistent and highlight one main CTA.\n\n#webdesign #smallbusiness #conversionrate #uiux #websiteaudit",
+  "caption_fb": "When I review a small-business website that isn't generating leads, the copy is rarely the main issue. It is usually the layout. When every text block, link, and button carries equal visual weight, your visitor's brain has to work too hard to find what matters. If you fix your margins, align elements to a clean grid, and reserve bright colors for a single main action, your site immediately looks more professional.",
+  "caption_li": "Most business owners assume low website conversion rates stem from weak messaging. In reality, visual hierarchy is often the primary bottleneck.\n\nWhen spacing is inconsistent and secondary elements compete with your primary call to action, cognitive load increases. Prospective clients abandon the page simply because scanning it requires too much effort.\n\nBy enforcing a clear grid, widening section padding, and limiting high-contrast styling to one key action button, you instantly increase clarity and trust.\n\nHow clearly does your homepage guide a visitor's eye?",
+  "slides": [
+    {
+      "title": "Most visitors judge your business before reading a word.",
+      "body": "If your page looks cluttered or uneven, visitors form an instant negative impression. Before they read your pitch, poor spacing makes your business feel amateur, leading to higher bounce rates.",
+      "kicker": "LAYOUT HIERARCHY"
+    },
+    {
+      "title": "Identical margins hide your primary call to action.",
+      "body": "If the gap between your headline and text matches the gap between sections, your visitor\u2019s eye won't know where to look. Group headlines close to their paragraph, and use wider gaps between distinct sections."
+    },
+    {
+      "title": "Too many bold buttons freeze your site visitors.",
+      "body": "Having three bright buttons (like 'Book Now', 'Learn More', 'Call Us') on one screen forces decision fatigue. Use one high-contrast color for your main goal, and keep secondary links neutral."
+    },
+    {
+      "title": "Uneven section padding signals poor operational standards.",
+      "body": "When text boxes sit off-grid or left margins shift per section, prospects subconsciously question your attention to detail. Consistent grid alignment builds immediate trust before a client ever reaches out."
+    },
+    {
+      "title": "A 10-second homepage test you can do today.",
+      "body": "Squint at your screen. Does your main button pop instantly? Are your section breaks obvious? If not, widen your section padding and turn off bold styling on secondary links."
+    }
+  ]
+}
