@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-23",
-  "n_posts": 18,
+  "updated": "2026-11-30",
+  "n_posts": 19,
   "platforms": {
-    "Instagram": 18,
-    "Facebook": 18,
+    "Instagram": 19,
+    "Facebook": 19,
     "LinkedIn": 0
   },
   "facebook_has_reach": false,
   "learning_active": true,
   "by_type": {
     "education": {
-      "posts": 11,
-      "avg_score": 0.436
+      "posts": 12,
+      "avg_score": 0.422
     },
     "authority": {
       "posts": 5,
-      "avg_score": 0.414
+      "avg_score": 0.468
     },
     "selling": {
       "posts": 2,
@@ -68,14 +68,14 @@
       "avg_score": 0.0
     },
     "Colour psychology": {
-      "posts": 1,
-      "avg_score": 0.0
+      "posts": 2,
+      "avg_score": 0.267
     }
   },
   "by_format": {
     "spot_the_problem": {
-      "posts": 6,
-      "avg_score": 0.8
+      "posts": 7,
+      "avg_score": 0.724
     },
     "before_after": {
       "posts": 1,
@@ -91,7 +91,7 @@
     },
     "process": {
       "posts": 2,
-      "avg_score": 0.0
+      "avg_score": 0.134
     }
   },
   "by_hook_style": {
@@ -104,8 +104,8 @@
       "avg_score": 0.0
     },
     "bold_claim": {
-      "posts": 1,
-      "avg_score": 0.0
+      "posts": 2,
+      "avg_score": 0.134
     },
     "question": {
       "posts": 4,
@@ -113,7 +113,7 @@
     },
     "spot_it": {
       "posts": 4,
-      "avg_score": 1.2
+      "avg_score": 1.267
     },
     "hidden_cost": {
       "posts": 2,
@@ -152,15 +152,15 @@
   ],
   "weak_hooks": [
     {
-      "title": "Count the colours visible before you scroll down.",
-      "attention": 0
-    },
-    {
       "title": "Is your contact page hiding behind a single form?",
       "attention": 0
     },
     {
       "title": "Stop sending paid ad traffic to your homepage.",
+      "attention": 0
+    },
+    {
+      "title": "Skimmers skip your paragraphs and miss your best offer.",
       "attention": 0
     }
   ],
