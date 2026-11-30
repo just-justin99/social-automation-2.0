@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "type": "education",
+  "format": "before_after",
+  "subject": "Accessibility",
+  "topic": "Accessibility",
+  "hook_style": "spot_it",
+  "label": "ACCESSIBILITY CHECK",
+  "caption_ig": "Squint at your website right now. Can you still read your body text clearly in bright sunlight? If not, you are losing customers simply because they cannot read your offers. Fix your text contrast today.\n\n#WebDesign #SmallBusiness #Accessibility #WebTips #UserExperience",
+  "caption_fb": "Take thirty seconds to test your website right now. Open it on your phone outside, and check if your text is actually easy to read against the background. When businesses use very light grey text, they inadvertently turn away customers who struggle to read it. Making your site clear and high-contrast ensures that every visitor can comfortably learn about your business and reach out to buy.",
+  "caption_li": "Many business websites lose potential leads simply because the body text is too faint to read comfortably.\n\nWhen contrast is too low, readers with tired eyes will often close the tab rather than strain to decipher your offers. Similarly, if your site cannot be navigated using a keyboard, you may shut out visitors who rely on alternative input devices.\n\nWebsite accessibility is about removing unnecessary friction so every interested visitor can read your message and contact your business. Does your site pass a quick visibility check?",
+  "slides": [
+    {
+      "title": "Test your text contrast in thirty seconds",
+      "body": "Open your site on your phone outdoors. If your light grey body text disappears in the sun, older customers or tired readers will leave immediately.",
+      "kicker": "ACCESSIBILITY CHECK"
+    },
+    {
+      "title": "Fix low contrast to stop visitors leaving",
+      "body": "Before: Light grey body text on a white background.\nAfter: Dark charcoal text on a white background.\nReason: Higher contrast makes every sentence readable without eye strain."
+    },
+    {
+      "title": "Can users buy using only a keyboard?",
+      "body": "Before: Using the mouse is the only way to checkout.\nAfter: Tabbing through fields and buttons using the keyboard.\nReason: Many users cannot use a mouse due to injuries or wrist strain."
+    },
+    {
+      "title": "Accessibility removes friction that kills sales",
+      "body": "When your site is hard to read or navigate, visitors bounce. Fixing contrast and keyboard controls means more people can actually buy from you."
+    }
+  ]
+}
