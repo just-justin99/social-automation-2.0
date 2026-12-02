@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-02",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Things businesses get wrong",
+  "topic": "Things businesses get wrong",
+  "hook_style": "myth_bust",
+  "label": "WEBSITE MISTAKES",
+  "caption_ig": "A slick layout won't fix bad messaging. If your website traffic isn't converting into actual enquiries, the problem usually isn't the visuals\u2014it's clarity. Run the 5-second test on your homepage today.\n\n#webdesign #smallbusiness #conversionrate #copywriting #smallbusinesstips",
+  "caption_fb": "Many business owners spend thousands on a visual redesign, expecting sales to jump immediately. But when prospective customers land on the page, they still can't tell what the business actually does within the first few seconds. If your headline relies on generic phrases instead of concrete details, visitors just click away to a competitor. Take a look at your homepage today and ask: is it obvious what problem we solve?",
+  "caption_li": "Many small business owners attribute low website conversions to outdated design. In practice, the issue is almost always a lack of clear communication.\n\nWhen a site uses ambiguous slogans, lists features instead of solutions, or presents visitors with three different call-to-action buttons of equal weight, friction increases and conversion drops.\n\nVisuals get attention, but explicit, consequence-led messaging drives revenue. Have you tested whether a first-time visitor can explain your core offering in under five seconds?",
+  "slides": [
+    {
+      "title": "Great design can't hide a confusing offer.",
+      "body": "Visitors don't leave because your font is wrong. They leave because they can't figure out what you actually do or how much it costs within seconds of landing on your page.",
+      "kicker": "WEBSITE MISTAKES"
+    },
+    {
+      "title": "Vague headlines like 'We Deliver Excellence' lose sales.",
+      "body": "If your main text sounds like a corporate mission statement, buyers won't stay to investigate. Tell them explicitly what you sell and who it is for right at the top.",
+      "kicker": "01"
+    },
+    {
+      "title": "Listing your services turns your site into a menu.",
+      "body": "When you only list tools, hours, or generic services, visitors start comparing your prices to local competitors. Frame your copy around the exact problem you solve to make price secondary.",
+      "kicker": "02"
+    },
+    {
+      "title": "Multiple competing buttons kill your main call to action.",
+      "body": "If 'Book a Call', 'Download Guide', and 'Learn More' all have equal visual weight, visitors freeze. Pick one primary action per page and make that single button stand out.",
+      "kicker": "03"
+    },
+    {
+      "title": "Run the 5-second stranger test today.",
+      "body": "Show your homepage to someone outside your industry for five seconds, then close the laptop. Ask what you sell. If they guess wrong, your headline is costing you daily leads."
+    }
+  ]
+}
