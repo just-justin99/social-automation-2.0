@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "type": "education",
+  "format": "before_after",
+  "subject": "User behaviour",
+  "topic": "User behaviour",
+  "hook_style": "myth_bust",
+  "label": "WEBSITE BEHAVIOR",
+  "caption_ig": "Most website visitors scan your page in seconds rather than reading every word. If your main message is hidden in long paragraphs or competing buttons, you may be losing enquiries before people even reach your services. Make your primary value obvious immediately.\n\n#webdesign #businessowner #webdesigner #smallbusiness #userexperience",
+  "caption_fb": "Most website visitors scan your page in seconds rather than reading every word. If your main message is hidden in long paragraphs or competing buttons, you may be losing enquiries before people even reach your services.\n\nTake a quick look at your own homepage today. Can a complete stranger figure out what you do and what to click next within five seconds? If not, simplifying your layout can keep more potential customers engaged.",
+  "caption_li": "When business owners look at their own website, they usually read every word. But potential customers do the exact opposite. They scan, hunt for fast answers, and make snap judgments in seconds.\n\nIf your homepage is packed with dense paragraphs and multiple competing buttons, visitors often experience fatigue and leave.\n\nSimplifying your layout and leading with a single, unmistakable offer helps keep attention where it belongs.\n\nHow often do you test your website from the perspective of a brand-new visitor?",
+  "slides": [
+    {
+      "title": "Visitors leave if they cannot understand you fast.",
+      "body": "People land on your homepage and decide within five seconds if you solve their problem. If they have to read paragraphs to figure out what you sell, they hit the back button.",
+      "kicker": "WEBSITE BEHAVIOR"
+    },
+    {
+      "title": "Burying your main service costs you leads.",
+      "body": "If your top paragraph describes your company history instead of the exact service you offer, impatient buyers assume you cannot help them and go to a competitor."
+    },
+    {
+      "title": "Too many choices make visitors quit.",
+      "body": "Putting five different links in your main banner creates decision fatigue. When users do not know which button to click first, they close the tab entirely."
+    },
+    {
+      "title": "Test your homepage on a stranger today.",
+      "body": "Ask someone who knows nothing about your business to look at your site for five seconds. If they cannot tell you what you do, you are losing paying clients."
+    }
+  ]
+}
