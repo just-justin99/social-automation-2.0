@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "type": "authority",
+  "format": "process",
+  "subject": "Digital marketing",
+  "topic": "Digital marketing",
+  "hook_style": "bold_claim",
+  "label": "DIGITAL MARKETING FIT",
+  "caption_ig": "If you're paying for clicks or driving social traffic to your main homepage, you're bleeding budget. Every traffic source has a specific job: answer the exact question that brought the visitor there. Audit your campaign links today before spending another dollar.\n\n#webdesign #smallbusinessmarketing #conversionrate #digitalmarketing #landingpage #cro",
+  "caption_fb": "One of the most common issues I see on small-business websites is sending all campaign traffic directly to the main homepage. If someone clicks an ad for a specific service, landing on a general page forces them to hunt through menus. Most people won't take the extra step\u2014they just click back and move on to a competitor. Before launching your next post or ad campaign, check where your link leads. Make sure the target page immediately matches what you promised in the link.",
+  "caption_li": "When evaluating website performance, driving traffic is only half the equation. The key disconnect for many small businesses is message mismatch: directing targeted campaign traffic to generic landing pages.\n\nIf an ad or post targets a specific buyer intent, forcing that visitor to navigate a broad homepage introduces unnecessary friction. Visitors expect an immediate connection to the context of their click.\n\nAuditing your link destinations to ensure tight alignment between source message and landing content is one of the highest-return fixes you can make.",
+  "slides": [
+    {
+      "title": "Sending ad traffic to your homepage wastes money",
+      "body": "When paid clicks or social posts land on your general homepage, visitors have to search for what brought them there. Most won't bother\u2014they just close the tab.",
+      "kicker": "DIGITAL MARKETING FIT"
+    },
+    {
+      "title": "Specific ads require matching landing pages",
+      "body": "If your ad promotes a specific service but your page lists everything you do, visitors get confused. Match the main headline on your page to the exact promise in your ad."
+    },
+    {
+      "title": "Hiding basic details sends searchers to competitors",
+      "body": "Local searchers want fast answers: service areas, starting rates, and availability. Hiding these behind 'contact us for a quote' forms causes prospective clients to leave immediately."
+    },
+    {
+      "title": "Most visitors leave without buying on day one",
+      "body": "First-time visitors rarely buy instantly. If your page only offers a heavy 'Book Now' button and no low-friction way to connect, you lose clients who needed more time."
+    },
+    {
+      "title": "Audit your links before spending another dollar",
+      "body": "Click every link in your ads, emails, and social bios. If any link lands on a page that doesn't answer the exact question the user had, update the link target today."
+    }
+  ]
+}
