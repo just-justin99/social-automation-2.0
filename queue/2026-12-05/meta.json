@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Brand strategy",
+  "topic": "Brand strategy",
+  "hook_style": "hidden_cost",
+  "label": "BRAND STRATEGY",
+  "caption_ig": "If your website text could belong to any of your competitors, you are forcing prospects to judge you on price alone.\n\nHere is how to fix it:\n1. Run the swap test (if a rival's logo fits your copy, rewrite it).\n2. Stop selling deliverables; start selling outcomes.\n3. Stop trying to serve everyone.\n\nClarity brings premium clients. Vague copy brings price shoppers.\n\n#brandstrategy #copywritingtips #smallbusinessgrowth #websiteconversion #positioning",
+  "caption_fb": "Most small business owners think prospects ask for discounts because of tight budgets. But in most cases, it happens because your website sounds identical to three competitors they checked right before you. If you list your services as generic deliverables like 'accounting' or 'consulting', you force buyers to compare hourly rates. If you want to charge higher rates without pushback, you need to state the exact result you deliver right on your homepage.",
+  "caption_li": "Unclear positioning is the primary reason potential clients push back on fees.\n\nWhen a B2B website leads with generic service lists rather than distinct business outcomes, buyers default to treating the company as a commodity.\n\nTo diagnose your positioning, try the 'swap test': replace your business name on your homepage with a direct competitor's. If the copy remains entirely accurate, your messaging lacks differentiation.\n\nSpecialists win on value. Generalists compete on price.",
+  "slides": [
+    {
+      "title": "The 'swap test' shows why prospects demand discounts.",
+      "body": "Replace your logo with a competitor's on your homepage. If the text still makes 100% sense, your messaging is generic. When you sound identical to others, price becomes the only deciding factor.",
+      "kicker": "BRAND STRATEGY"
+    },
+    {
+      "title": "You list your deliverables instead of the result.",
+      "body": "Writing \"We offer custom accounting services\" makes you a commodity. Writing \"We cut small business tax bills by 20%\" sells a result. Clients pay premium rates for outcomes, not your labor.",
+      "kicker": "01"
+    },
+    {
+      "title": "Safe, broad copy quietly kills high-paying leads.",
+      "body": "Claiming you help \"businesses of all sizes\" feels safe, but high-value clients want specialized experts. If they don't see their exact business type mentioned, they assume you lack relevant experience and leave.",
+      "kicker": "02"
+    },
+    {
+      "title": "A menu of 10 services dilutes your expertise.",
+      "body": "When your homepage leads with 10 different offers, visitors label you a generalist. Pick your strongest revenue driver, make it the hero offer, and push secondary services below the fold.",
+      "kicker": "03"
+    },
+    {
+      "title": "Rewrite your main headline using this clear formula.",
+      "body": "Use this structure: [Who you help] + [Specific problem you eliminate] + [The target outcome]. When a prospect sees their exact problem named immediately, price becomes a secondary concern."
+    }
+  ]
+}
