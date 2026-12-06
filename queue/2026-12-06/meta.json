@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "type": "education",
+  "format": "before_after",
+  "subject": "SEO",
+  "topic": "SEO",
+  "hook_style": "spot_it",
+  "label": "LOCAL SEO TIP",
+  "caption_ig": "Hover over your website tab right now. Does it say \"Home\" or \"Welcome\"? \ud83d\uded1 That default text is quietly hurting your local Google rankings.\n\nSwipe through for the 2-minute fix and copy-paste formula for your website builder.\n\n#localseo #smallbusinesstips #websiteoptimization #seostrategy #localbusiness",
+  "caption_fb": "Open your business website on a desktop computer and look at the text on the browser tab. If it simply says \"Home\" or \"Welcome\", search engines don't know what you do or where you operate.\n\nWhen someone down the street searches for your exact service, Google shows competitors who actually put their location in their page title.\n\nThe fix takes less than two minutes in Wix, Squarespace, or WordPress. Check the slides above for the exact formula to copy.",
+  "caption_li": "One of the highest-leverage SEO fixes for small business owners takes under two minutes: updating your browser tab titles (title tags).\n\nWhen a homepage title defaults to \"Home\" or \"Welcome\", you waste the primary signal search engines use to match local buyers to your business.\n\nReplacing generic labels with [Primary Service] + [City, State] gives Google immediate context on where to rank your site.\n\nTake a look at your browser tabs today. What does your homepage title currently tell Google?",
+  "slides": [
+    {
+      "title": "Hover over your browser tab right now.",
+      "body": "If it says \"Home\" or \"Welcome\", Google treats your site as invisible for local searches. You are handing rankings to competitors who simply named their page after their city and service.",
+      "kicker": "LOCAL SEO TIP"
+    },
+    {
+      "title": "Fix your homepage title in 60 seconds.",
+      "body": "Bad: \"Home | Smith & Co.\"\nGood: \"Commercial Electrician in Denver | Smith & Co.\"\n\nGoogle relies on this exact tab text to decide if you show up when someone nearby searches for help."
+    },
+    {
+      "title": "Stop naming your main service page \"Services\".",
+      "body": "Bad: \"Services | What We Do\"\nGood: \"Emergency Roof Repair in Austin, TX\"\n\nNobody searches for \"Services.\" Customers search for the exact problem they need fixed in their town right now."
+    },
+    {
+      "title": "Use this exact formula on every page.",
+      "body": "[Primary Service] in [City, State] | [Business Name]\n\nCheck your site tab today. Updating this single field in Wix, Squarespace, or WordPress instantly improves your local search context."
+    }
+  ]
+}
