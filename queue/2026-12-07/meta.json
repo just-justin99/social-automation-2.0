@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "type": "education",
+  "format": "before_after",
+  "subject": "Colour psychology",
+  "topic": "Colour psychology",
+  "hook_style": "bold_claim",
+  "label": "COLOUR & TRUST",
+  "caption_ig": "Switching a website button to red won't save a weak offer or double sales overnight. Colour psychology isn't about magical rules\u2014it's about contrast and context.\n\nWhen small business websites use high-contrast accent colours on every tag, header, and secondary link, visitors experience visual fatigue. Nothing stands out, so nobody clicks.\n\nSwipe through to see how to audit your site palette for clarity and credibility.\n\n#webdesign #smallbusiness #conversionrate #landingpage #brandstrategy",
+  "caption_fb": "A lot of business owners are told that blue builds trust and red drives quick sales. But in practice, relying on these generic rules creates more confusion than conversions.\n\nIf your website uses bright, high-energy accent colours on every button, box, and link, your main call to action gets completely lost. Worse, if your visual palette contradicts the nature of your service\u2014like neon shades on an accounting site\u2014prospective clients feel uneasy without knowing why.\n\nTake a quick look at your homepage today: is your main 'Book a Call' or 'Buy Now' button the only high-contrast element on the page, or is it competing with five other bright accents?",
+  "caption_li": "Popular marketing advice often oversimplifies colour psychology. You'll frequently hear that blue equals trust, green equals growth, and red equals instant conversion.\n\nIn web design, colour drives user action through contrast and expectation, not rigid emotional formulas.\n\nTwo common mistakes we see on small business websites:\n\n1. Visual dilution: Using vivid brand colours on secondary links, badges, and headers, leaving the primary call to action with zero contrast.\n2. Context misalignment: Choosing ultra-vivid, trendy palettes for high-risk corporate or advisory services, which quietly erodes perceived authority.\n\nColour should create immediate visual hierarchy and reinforce your market positioning.\n\nHow did you select the primary accent colour for your current website?",
+  "slides": [
+    {
+      "title": "If every button is bright, clients click nothing.",
+      "body": "Using accent colours for headers, links, badges, and secondary buttons buries your main call to action. When everything competes for attention, confused visitors scroll past without buying.",
+      "kicker": "COLOUR & TRUST"
+    },
+    {
+      "title": "Reserve your brightest colour for one single action.",
+      "body": "Before: Bright tags, links, and three competing button colours.\n\nAfter: Neutral background with one vibrant accent color on primary actions.\n\nResult: Immediate visual clarity that guides confused visitors straight to your main offer."
+    },
+    {
+      "title": "Vivid trendy palettes can quietly destroy business credibility.",
+      "body": "Before: Neon accents on a financial advisory site.\n\nAfter: Muted, grounded tones reflecting stability and precision.\n\nResult: Your design matches risk expectations. If your site looks like a toy store, high-ticket clients bounce."
+    },
+    {
+      "title": "Stop choosing website colours based on generic rules.",
+      "body": "Blue won't automatically build trust, and green won't force sales. Colour works through contrast and context. Squint at your homepage: does your main call to action stand out instantly, or does it blend into the noise?"
+    }
+  ]
+}
