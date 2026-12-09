@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-09",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "UI/UX",
+  "topic": "UI/UX",
+  "hook_style": "question",
+  "label": "WEBSITE USABILITY",
+  "caption_ig": "Most business owners build their site on a computer screen and forget that over half of their clients visit from a phone.\n\nIf your site requires precision tapping or uses desktop-only hover menus, you're losing leads every single day.\n\nRun the one-thumb test on your site today to catch these bugs before your next visitor leaves.\n\n#websiteusability #webdesign #smallbusinesstips #cro #conversionrate #mobiledesign",
+  "caption_fb": "When was the last time you opened your own business website on your phone and tried to fill out your contact form?\n\nMost of us review and edit our websites on laptop screens. But your prospective clients are almost certainly viewing it on their phones while multitask-browsing.\n\nSmall design issues\u2014like main menu links that only show up when you hover a mouse over them, or buttons crammed too close together\u2014make your site feel broken on mobile. People rarely complain; they just hit the back button and call a competitor instead.\n\nTake two minutes today to open your site on your phone and try using it with only one hand. If anything feels tedious or hard to tap, it's costing you inquiries.",
+  "caption_li": "Mobile usability issues rarely trigger technical errors, which makes them easy for business owners to overlook.\n\nWhen auditing small-business websites, I regularly spot three high-friction issues on mobile devices:\n\n1. Navigation dropdowns built on hover effects that fail entirely on touchscreens.\n2. Tap targets (buttons and text links) spaced too closely together, causing accidental clicks.\n3. Long contact forms requesting non-essential information before establishing trust.\n\nThese physical friction points directly suppress conversion rates. Mobile visitors operate with low patience; if navigating requires effort, they return to search results.\n\nA simple diagnostic: attempt to navigate your site and submit an inquiry using only one thumb. Any friction you encounter is actively driving away prospective clients.",
+  "slides": [
+    {
+      "title": "Is your mobile website secretly frustrating buyers?",
+      "body": "Most business owners build sites on desktops and never test them on phones. Small friction points like tiny buttons or broken menus silently turn ready-to-buy clients away.",
+      "kicker": "WEBSITE USABILITY"
+    },
+    {
+      "title": "Tap targets are too small for thumbs",
+      "body": "If your contact link sits right next to another link, phone users tap the wrong page. Two misclicks and they leave. Space your buttons at least 48 pixels apart.",
+      "kicker": "01"
+    },
+    {
+      "title": "Hover menus don't work on mobile screens",
+      "body": "Phones don't have mouse cursors. If sub-pages only open when hovering over a main menu item, mobile users can't access them. Switch to tap-to-open accordion menus.",
+      "kicker": "02"
+    },
+    {
+      "title": "Mobile forms asking for too much info",
+      "body": "Typing long answers on a phone screen is tedious. Asking for full addresses or extra details upfront cuts form completions dramatically. Ask only for name, email, and phone.",
+      "kicker": "03"
+    },
+    {
+      "title": "Run the 10-second 'one thumb' test today",
+      "body": "Open your site on your phone. Try booking a service or sending an inquiry using only one hand. If you misclick or struggle, your visitors are leaving."
+    }
+  ]
+}
