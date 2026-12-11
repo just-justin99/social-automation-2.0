@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "type": "education",
+  "format": "before_after",
+  "subject": "Web design",
+  "topic": "Web design",
+  "hook_style": "myth_bust",
+  "label": "LAYOUT MISTAKES",
+  "caption_ig": "Most business owners treat empty space on a website like wasted space. In reality, crowded pages look amateur and cost you leads. Left-align long text blocks and double the spacing around your main buttons today.\n\nWhich of these 4 issues is on your site right now?\n\n#webdesign #smallbusiness #conversiontips #websitebuilder #cro",
+  "caption_fb": "When business owners design their own websites, the instinct is usually to fill every empty corner with text, badges, or images. But when everything on the page is fighting for attention, potential customers end up reading nothing.\n\nIf your website feels hard to read, start with two quick fixes: left-align any body copy longer than two lines, and add generous space around your primary call-to-action buttons. Giving your layout room to breathe makes your business look established and helps visitors take action faster.",
+  "caption_li": "Unreadable website layouts lose qualified leads long before bad copy does.\n\nA frequent issue on small business websites is the fear of blank space. Owners often crowd headers, text, and buttons together, or center-align multi-line paragraphs because it looks symmetrical.\n\nHowever, forcing readers to hunt for the start of every line creates unnecessary friction. Left-aligning body text and increasing padding around core offers creates an immediate visual path for potential clients.\n\nWhen was the last time you tested your homepage readability on a mobile device?",
+  "slides": [
+    {
+      "title": "Cramming text onto your homepage looks like spam.",
+      "body": "When you pack every gap with images, badges, and copy, visitors can't tell what matters. Blank space makes a business look established, not cheap. Give your content room to be read.",
+      "kicker": "LAYOUT MISTAKES"
+    },
+    {
+      "title": "Centered paragraphs force visitors to work too hard.",
+      "body": "Centered text looks clean on short headlines, but centering full paragraphs ruins readability. The human eye needs a consistent left edge to scan quickly. Left-align body copy so prospective clients actually read it."
+    },
+    {
+      "title": "Tightly packed buttons get skipped by buyers.",
+      "body": "If your call-to-action button is jammed right against text, it blends into the background. Add double the padding around main buttons and main section headers to force the eye to stop there."
+    },
+    {
+      "title": "The 3-second layout check for your website.",
+      "body": "Squint at your homepage. If your main headline, benefit statement, and buy button don't instantly stand out from everything else, your layout is broken. Fix spacing and text alignment before touching copy."
+    }
+  ]
+}
