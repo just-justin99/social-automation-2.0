@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "SEO",
+  "topic": "SEO",
+  "hook_style": "hidden_cost",
+  "label": "LOCAL SEO BASICS",
+  "caption_ig": "If nearby customers search for what you do and your website doesn't show up, you don't have a marketing problem\u2014you have a local SEO problem. Search engines don't guess. If your address varies or your services are lumped onto one page, Google simply shows your competitors instead.\n\nHere are 4 quick fixes you can check on your website today.\n\n#localseo #smallbusiness #webdesign #localbusiness #seo",
+  "caption_fb": "When someone down the street searches for a service you offer, Google looks for exact matches and clear local proof. If your website has subtle errors\u2014like listing 'Suite B' on your site but 'Unit B' on Google Business\u2014the algorithm gets hesitant about recommending you. You don't need to hire an expensive agency to fix these basics. Check your address consistency, separate your service pages, and update your page titles today.",
+  "caption_li": "Local SEO for small businesses rarely requires complex technical tricks. In most website audits, local search visibility suffers due to simple formatting oversights.\n\nCommon issues include:\n- Address inconsistencies between your website footer and Google Business Profile\n- Bundling multiple distinct services onto a single generic webpage\n- Using vague page headings like 'Welcome' instead of targeted location phrases\n\nCorrecting these basic location signals builds immediate search engine credibility and ensures local buyers find your business first.",
+  "slides": [
+    {
+      "title": "Why nearby competitors outrank you on Google Maps",
+      "body": "When someone nearby searches for your service, Google prioritizes businesses with crystal-clear location signals. Missing or vague site details mean local customers get routed straight to your competitors instead.",
+      "kicker": "LOCAL SEO BASICS"
+    },
+    {
+      "title": "A mismatched address drops your Google Map rank",
+      "body": "If your website footer lists 'Suite 4' but Google Business says 'Unit 4', Google loses confidence in your real location. Make your name, address, and phone number 100% identical across the web.",
+      "kicker": "01"
+    },
+    {
+      "title": "One single 'Services' page hurts your local ranking",
+      "body": "Listing plumbing, heating, and drain clearing on one page forces Google to guess. Give each service its own dedicated page so you rank higher for specific local searches.",
+      "kicker": "02"
+    },
+    {
+      "title": "Headings like 'Welcome' waste your best SEO space",
+      "body": "Google reads your main page title to figure out what you do. Swap vague headers like 'Welcome' or 'Our Philosophy' with specific terms like 'Commercial Electrician in Austin'.",
+      "kicker": "03"
+    },
+    {
+      "title": "Embed a live Google Map on your contact page",
+      "body": "Adding an interactive Google Map iframe to your contact page directly ties your site to your Google Business Profile, proving your physical location and boosting local search trust."
+    }
+  ]
+}
