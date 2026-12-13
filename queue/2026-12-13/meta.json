@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "AEO",
+  "topic": "AEO",
+  "hook_style": "bold_claim",
+  "label": "AI SEARCH TRAFFIC",
+  "caption_ig": "Google AI and ChatGPT don't read your website the way humans do. They scan for plain, extractable facts. If your pricing or turnaround times are buried in brand narrative or trapped inside graphics, search tools will recommend someone else.\n\nTest your site: Copy a paragraph from your services page into ChatGPT and ask \"What are this company's prices?\" If it gets confused, search bots will too.\n\n#webdesign #searchengines #smallbusiness #seo #websitecontent",
+  "caption_fb": "More prospective clients are using AI tools and Google search summaries to find local services. These engines don't browse your site to appreciate creative design\u2014they extract plain text facts. If your prices, process, or core services are hidden inside long narrative paragraphs or menu graphics, AI tools will recommend a competitor who presents those details clearly. Adding a simple, plain-text question and answer block helps ensure search tools can actually read and quote your business.",
+  "caption_li": "Search behavior is shifting rapidly from traditional web links to AI-generated answer summaries.\n\nWhen buyers ask Google AI Overviews or Perplexity for local service recommendations, those engines extract data only from sites with clear, structured plain text. They cannot read text flattened inside graphics or PDFs.\n\nIf your website buries core service details inside marketing copy or image files, automated search tools will simply skip your business.\n\nConverting key facts into clean, plain-text Q&A sections ensures your business remains visible in modern search results.",
+  "slides": [
+    {
+      "title": "AI search ignores websites with vague paragraphs.",
+      "body": "Google AI Overviews and ChatGPT don't browse your website like a human. If your site relies on storytelling text instead of direct facts, AI search tools skip you and quote a competitor who states facts clearly.",
+      "kicker": "AI SEARCH TRAFFIC"
+    },
+    {
+      "title": "Hiding your prices in text costs you leads.",
+      "body": "When prospective clients ask AI engines what you charge, tools scan for exact numbers. If your pricing requires reading three paragraphs to figure out, AI search tools will recommend a competitor with direct rates.",
+      "kicker": "01"
+    },
+    {
+      "title": "Search tools look for exact buyer questions.",
+      "body": "AI engines match search queries directly to your headings. Without explicit headings like \"What is your turnaround time?\" followed by a one-sentence answer, search assistants treat your business as having no answer at all.",
+      "kicker": "02"
+    },
+    {
+      "title": "Text trapped in images is invisible to AI.",
+      "body": "If your price list, menu, or service package lives inside a Canva graphic or downloadable PDF, AI search tools cannot read it. To AI search engines, that vital business information simply does not exist.",
+      "kicker": "03"
+    },
+    {
+      "title": "Fix this today with a plain-text FAQ.",
+      "body": "List your top three customer questions as clear headings. Answer each in plain text directly underneath in 20 words or less. Keep it as HTML text on the page, never saved inside an image."
+    }
+  ]
+}
