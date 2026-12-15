@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "type": "education",
+  "format": "before_after",
+  "subject": "Accessibility",
+  "topic": "Accessibility",
+  "hook_style": "spot_it",
+  "label": "WEBSITE ACCESSIBILITY",
+  "caption_ig": "Most website owners do not realize their design hides their offer from real buyers.\n\nLight grey text, hover-only menus, and missing image tags create friction for mobile users and screen readers alike.\n\nRun a quick audit: turn down your brightness and try navigating your homepage using only the Tab key.\n\nIf you hit a wall, your visitors are hitting it too. Fix these three areas to stop losing traffic.\n\n#webdesign #smallbusinesswebsite #websiteaudit #uxdesign #conversionrate",
+  "caption_fb": "If you designed your website on a big laptop screen in a dark office, it probably looks great to you. But a lot of your actual customers are browsing on low screen brightness in direct sunlight, or using tablets where hover menus simply do not work.\n\nBasic accessibility is not about legal jargon or massive rebuilds. It is about making sure people can actually read your text, click your buttons, and check out without getting frustrated.\n\nTry opening your homepage on your phone outdoors today. If you have to squint to read your pricing or main offer, switch that light grey body text to solid charcoal or black. It is one of the fastest ways to lower your bounce rate.",
+  "caption_li": "When auditing small business websites, I regularly find three critical accessibility flaws that directly hurt conversion rates:\n\n1. Low-contrast body text that disappears on mobile screens in bright light.\n2. Navigation menus that rely entirely on mouse hover states, locking out touchscreens and keyboard navigation.\n3. Generic image file names that hide visual content from screen readers and search engine crawlers.\n\nAccessibility improvements are often framed purely around compliance, but the operational benefit is clear: fixing these friction points makes your website easier to browse for every potential client.\n\nHave you ever tested your homepage using only the Tab key?",
+  "slides": [
+    {
+      "title": "Dim your screen to find invisible website text",
+      "body": "If light grey text disappears at 50% brightness, mobile users in sunlight cannot read your offer. Switch body copy to dark charcoal or black so visitors do not bounce.",
+      "kicker": "WEBSITE ACCESSIBILITY"
+    },
+    {
+      "title": "Unlabeled images cost you search traffic and sales",
+      "body": "Screen readers skip image files named 'IMG_4021.jpg', and Google cannot index them. Add descriptive alternative text to every photo so visually impaired buyers and search engines understand your products."
+    },
+    {
+      "title": "Hover-only menus break on phones and tablets",
+      "body": "If dropdown menus only appear when hovering a cursor, touchscreen users and keyboard navigators get stuck. Ensure main navigation links open on click or tap, not just hover."
+    },
+    {
+      "title": "Run this 60-second keyboard test on your homepage",
+      "body": "Press the Tab key on your keyboard. Can you clearly see a box highlighting each link as you move down the page? If not, keyboard and screen-reader users cannot navigate your business."
+    }
+  ]
+}
