@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-16",
+  "type": "education",
+  "format": "list",
+  "subject": "User behaviour",
+  "topic": "User behaviour",
+  "hook_style": "hidden_cost",
+  "label": "USER BEHAVIOUR",
+  "caption_ig": "Your website visitors aren't reading every word\u2014they're scanning for quick answers. If your page layout makes that hard, you're losing leads every single day. Swipe through to check if your site has these 3 common formatting issues.\n\n#webdesign #smallbusiness #conversionrate #landingpage #cro #userbehavior",
+  "caption_fb": "Most small business owners write website content assuming visitors read top to bottom. In reality, people scan pages in a matter of seconds. They look for distinct headings, bulleted lists, and high-contrast buttons to decide whether to stay or leave.\n\nIf your layout buries key information inside dense text blocks or uses identical call-to-action buttons, potential clients move on without reaching out. Reviewing your homepage formatting is often the easiest way to improve lead volume without spending more on marketing.",
+  "caption_li": "Design choices directly impact conversion rates. When auditing small business websites, we frequently spot layout habits that actively resist how users scan digital pages.\n\nThree friction points to review on your site today:\n\n1. Dense paragraphs: Bolding text inside long blocks does not draw the eye. Use structured lists instead.\n2. Banner blindness: Heavy graphic headers are often skipped instinctively because they resemble display ads.\n3. Equal-weight CTAs: Giving primary and secondary actions identical styling causes hesitation at the point of conversion.\n\nA simple visual hierarchy check can prevent qualified visitors from quietly dropping out of your funnel.",
+  "slides": [
+    {
+      "title": "3 visual layout mistakes costing you web leads",
+      "body": "Visitors do not read your website line by line\u2014they scan in seconds. If your core offer or contact details take effort to find, prospects bounce to a competitor without telling you why.",
+      "kicker": "USER BEHAVIOUR"
+    },
+    {
+      "title": "Highlighting text inside dense paragraphs fails",
+      "body": "Readers jump between high-contrast elements. When key details sit inside heavy text blocks, bolding words won't save them. Move key claims, prices, and services out of paragraphs into standalone bullet points.",
+      "kicker": "01"
+    },
+    {
+      "title": "Full-width top banners get treated like ads",
+      "body": "Users suffer from banner blindness. Large, flashy graphic headers at the top of pages get skipped because they look like third-party ads. Clean, bold text headers reliably outperform heavy graphic banners.",
+      "kicker": "02"
+    },
+    {
+      "title": "Equal-style buttons trigger decision paralysis",
+      "body": "When 'Book a Call' and 'Learn More' use identical button colors and sizes, visitors hesitate. Give your main action high visual contrast, and turn secondary actions into plain text links or outlined buttons.",
+      "kicker": "03"
+    },
+    {
+      "title": "Run the 5-second scan test on mobile",
+      "body": "Open your homepage on your phone. Can a first-time visitor identify what you do, who it's for, and how to buy within five seconds? If not, strip away decorative fluff and simplify your layout."
+    }
+  ]
+}
