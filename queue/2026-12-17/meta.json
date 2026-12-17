@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-17",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Business positioning",
+  "topic": "Business positioning",
+  "hook_style": "bold_claim",
+  "label": "WEBSITE POSITIONING",
+  "caption_ig": "When your website copy is generic, price becomes the only metric left for clients to evaluate. If your homepage looks like every competitor in town, expect price shopping.\n\nFix your header text today with the formula in slide 5.\n\n#copywriting #smallbusiness #webdesign #positioning #businessowner",
+  "caption_fb": "Most small business owners list basic service categories on their homepage and wonder why potential clients immediately ask for price cuts.\n\nWhen you use vague language like 'quality service' or generic trade titles, buyers assume you offer the exact same thing as the guy down the street. That makes price your only differentiator.\n\nTry the simple test in slide 3: cover your business name on your site. Could a competitor put their logo there without changing a single word? If so, it's time to rewrite your main headline.",
+  "caption_li": "If your homepage copy could sit on a competitor's website without raising eyebrows, your positioning is costing you revenue.\n\nWhen prospective buyers scan generic service listings, they default to comparing hourly rates or baseline estimates. Specificity protects your margins by shifting the focus from cost to capability.\n\nA clear positioning statement does not narrow your reach unnecessarily\u2014it gives qualified clients a concrete reason to choose your business over a cheaper alternative.\n\nReview your main hero section today. Does it explicitly name who you serve and the exact problem you solve?",
+  "slides": [
+    {
+      "title": "Generic website copy defaults buyers to price shopping.",
+      "body": "When your site doesn't clearly show why you are different, visitors compare your prices directly against competitors. You end up losing deals to cheaper, lower-quality options.",
+      "kicker": "WEBSITE POSITIONING"
+    },
+    {
+      "title": "Listing basic services turns you into a commodity.",
+      "body": "Writing 'accounting', 'plumbing', or 'web design' on your homepage forces visitors to compare rates. Frame your services around specific business outcomes instead of generic trade labels.",
+      "kicker": "01"
+    },
+    {
+      "title": "Run the competitor logo swap test today.",
+      "body": "Cover your logo on your homepage. If a local competitor could swap their name in without changing any text, your copy gives buyers zero reason to pick you.",
+      "kicker": "02"
+    },
+    {
+      "title": "Buzzwords like 'quality service' kill buyer trust.",
+      "body": "Vague phrases like 'reliable team' or 'custom solutions' sound like filler to buyers. Replace them with concrete details, like fast turnaround times or clear warranty terms.",
+      "kicker": "03"
+    },
+    {
+      "title": "Fix your main header with this simple formula.",
+      "body": "Rewrite your main header to state: 'We help [specific client] solve [specific problem] without [common annoyance].' If you can't fill those in, visitors won't understand your value."
+    }
+  ]
+}
