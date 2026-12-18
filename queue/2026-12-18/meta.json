@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-18",
+  "type": "education",
+  "format": "list",
+  "subject": "Things businesses get wrong",
+  "topic": "Things businesses get wrong",
+  "hook_style": "spot_it",
+  "label": "WEBSITE FLAWS",
+  "caption_ig": "Stop losing ready-to-buy clients to small layout mistakes. Check your homepage on your phone today: stick to one main call-to-action, remove header social links, and use real photos of your team.\n\nWhich of these three is on your site right now?\n\n#conversionrate #smallbusinesstips #websiteoptimization #webdesign #localbusiness",
+  "caption_fb": "Most small business owners think they have a traffic problem when they actually have a homepage problem.\n\nIf you have multiple competing buttons, social media links in your top header, or generic stock photos, you're making it hard for interested visitors to hire you.\n\nTaking ten minutes to move your social links to the footer and clear out extra buttons can immediately increase the enquiries you get from existing visitors.",
+  "caption_li": "Before investing in new marketing campaigns, audit your homepage layout on a mobile device.\n\nThree common setup issues regularly reduce site conversions:\n1. Multiple competing calls-to-action in the top section.\n2. Header links that drive visitors off-site to social channels.\n3. Generic stock imagery that fails to build local trust.\n\nAddressing these structural leaks ensures your existing traffic translates into measurable business inquiries.",
+  "slides": [
+    {
+      "title": "3 homepage flaws costing you leads right now",
+      "body": "Open your site on your phone right now. Small layout habits might be quietly driving ready-to-buy customers away before they even read what you actually offer.",
+      "kicker": "WEBSITE FLAWS"
+    },
+    {
+      "title": "Too many header buttons means fewer total enquiries",
+      "body": "When your top section has 'Book Now', 'Learn More', and 'View Pricing' all competing for attention, visitors hesitate. Pick one primary action you want visitors to take.",
+      "kicker": "01"
+    },
+    {
+      "title": "Generic stock photos make your business look fake",
+      "body": "Stock images of polished models tell potential clients nothing about your business. Real photos of your team, van, office, or actual work build immediate local credibility.",
+      "kicker": "02"
+    },
+    {
+      "title": "Social links in your header leak paid traffic",
+      "body": "You worked hard to get someone to your website. Putting social icons right at the top invites them to leave and get lost in notifications. Move those links to the footer.",
+      "kicker": "03"
+    },
+    {
+      "title": "Fix these page leaks before paying for ads",
+      "body": "Driving fresh traffic won't help if your homepage confuses visitors. Simplify your header, stick to one main button, and use real pictures before spending money on marketing."
+    }
+  ]
+}
