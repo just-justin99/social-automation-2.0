@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-20",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Digital marketing",
+  "topic": "Digital marketing",
+  "hook_style": "hidden_cost",
+  "label": "MARKETING DISCONNECT",
+  "caption_ig": "If you're paying for ads or writing emails, stop sending clicks to your homepage.\n\nYour homepage is built to introduce your brand, not close a specific offer. When visitors have to hunt through your menu to find what you just promoted, they leave.\n\nMatch every link directly to the campaign page.\n\n#webdesign #landingpages #digitalmarketingtips #smallbusinessowner #conversionrate",
+  "caption_fb": "If you're spending time or money driving traffic to your website, check where your links actually land.\n\nSending social followers, newsletter readers, or paid ad clicks directly to your general homepage creates unnecessary friction. Your homepage is like a lobby with options for everything you do. But when someone clicks a specific offer, they expect to land on that exact offer, not search a menu.\n\nIf they have to dig through navigation to find what made them click, most will close the tab. Audit your active links this week and make sure each campaign points directly to a dedicated destination page.",
+  "caption_li": "Marketing campaigns frequently fail at the final friction point: link destination.\n\nIt is common to invest heavily in ad spend, social content, and email copy, only to direct all resulting traffic to a primary website homepage.\n\nA homepage is designed for general exploration. Ad and email traffic, however, arrives with specific intent. Forcing high-intent visitors to search your site navigation for the offer they clicked leads to drop-offs and wasted budget.\n\nAligning campaign links 1-to-1 with targeted destination pages significantly reduces friction and improves conversion rates.\n\nHow currently do you structure landing pages for your marketing campaigns?",
+  "slides": [
+    {
+      "title": "Why sending promo traffic to your homepage fails",
+      "body": "Your homepage is a digital lobby designed for browsing, not buying. When traffic arrives looking for one specific service, forcing them to navigate your main menu drops conversions immediately.",
+      "kicker": "MARKETING DISCONNECT"
+    },
+    {
+      "title": "Your Instagram link in bio is leaking leads",
+      "body": "If your post highlights a specific service, linking to your main website forces visitors to search. If they don't see that exact service within seconds, they return to scrolling.",
+      "kicker": "01"
+    },
+    {
+      "title": "Email clicks vanish when forced to search menus",
+      "body": "Sending newsletter subscribers to your generic front page destroys campaign intent. If an email promotes one specific offer, link directly to that offer's page\u2014never your homepage.",
+      "kicker": "02"
+    },
+    {
+      "title": "Paid ads burn budget on generic pages",
+      "body": "Search ad clicks are expensive. Sending ready-to-buy searchers to a broad homepage forces them to hunt through your site structure, causing quick bounces you still paid for.",
+      "kicker": "03"
+    },
+    {
+      "title": "Apply the 1-to-1 link rule today",
+      "body": "Audit your current social bio, active ad campaigns, and newsletters. Ensure every single link points strictly to a page dedicated to that exact promotion, reducing drop-off instantly."
+    }
+  ]
+}
