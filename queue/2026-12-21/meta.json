@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "type": "education",
+  "format": "before_after",
+  "subject": "SEO",
+  "topic": "SEO",
+  "hook_style": "spot_it",
+  "label": "LOCAL SEARCH SEO",
+  "caption_ig": "Your browser tab shows your meta title. Google reads this first to rank local results. If it just says 'Home', you are invisible to nearby buyers searching for your exact service. Fix it in your site settings today.\n\n#localseo #smallbiztips #webdesigntips #localbusiness #seohelp",
+  "caption_fb": "Take a look at the very top of your browser tab right now. Does it just say 'Home' or your company name?\n\nGoogle relies on that exact line of text to figure out what you do and where you operate. If a local buyer searches for your service and your title tag is generic, Google will send them to your competitor instead. Updating it takes five minutes and directly impacts your local search traffic.",
+  "caption_li": "One of the most common SEO mistakes I see on small business websites is a wasted homepage title tag.\n\nMany sites leave this field set to 'Home' or the business name. Search engines use this text as a primary ranking signal to match local intent.\n\nWhen you combine your primary service and city in your page title, you give search engines the exact data they need to route ready buyers to your site. Check your browser tab today and see what your customers are reading.",
+  "slides": [
+    {
+      "title": "Check your browser tab right now.",
+      "body": "If it says 'Home', Google and local buyers searching your city have no idea what you sell. You are losing clicks to competitors who list their exact services.",
+      "kicker": "LOCAL SEARCH SEO"
+    },
+    {
+      "title": "Fix your homepage title tag today.",
+      "body": "Before: Home | Smith Plumbing\n\nAfter: Emergency Drain Cleaning in Austin | Smith Plumbing\n\nSearch engines read this exact text first to match local queries."
+    },
+    {
+      "title": "Stop using 'Services' as your page name.",
+      "body": "Before: Services | What We Do\n\nAfter: Commercial Roof Repair in Denver\n\nClients search Google for specific problems, not generic labels. Name the exact fix they need."
+    },
+    {
+      "title": "Google rewards clarity over brand cleverness.",
+      "body": "Your business name belongs in your logo, not your main search title. Put your core service and city there instead so Google sends you ready buyers."
+    }
+  ]
+}
