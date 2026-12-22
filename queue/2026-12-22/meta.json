@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-22",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Things your website should have",
+  "topic": "Things your website should have",
+  "hook_style": "spot_it",
+  "label": "WEBSITE AUDIT",
+  "caption_ig": "Put your website to the test with a simple five-second mobile check today. Fixing vague headlines and obvious contact barriers stops visitors from bouncing to a competitor.\n\n#smallbusiness #websitetips #conversionrate #businessowner #webredesign",
+  "caption_fb": "Take thirty seconds to test your business website today. Open your homepage on your phone and hand it to a friend for just five seconds. If they cannot immediately tell what you sell and who your service is for, your visitors are likely experiencing the exact same confusion. Clear headlines, obvious call buttons, and easy-to-find contact details keep people on your page instead of sending them straight to a competitor.",
+  "caption_li": "Most small-business websites fail a very simple thirty-second clarity test.\n\nWhen a prospective client lands on your homepage, they should immediately understand what you do and how to take the next step. If your headline relies on clever industry buzzwords or your contact details are buried behind multiple menu clicks, you are quietly losing enquiries.\n\nOpen your site on your phone today and ask someone unfamiliar with your work to review it. What is the very first thing they notice?",
+  "slides": [
+    {
+      "title": "Can a stranger guess what you sell?",
+      "body": "Cover your logo. If someone cannot tell what you sell within five seconds using only your headline, you are losing inquiries to competitors who are clearer.",
+      "kicker": "WEBSITE AUDIT"
+    },
+    {
+      "title": "Clever headlines cost you paying customers.",
+      "body": "If your main heading uses vague industry buzzwords instead of plain English, tired readers leave. Clear always beats clever when people want a fast solution.",
+      "kicker": "01"
+    },
+    {
+      "title": "Too many buttons kill your conversions.",
+      "body": "When your header has three or four competing calls to action, visitors hesitate. Too many choices lead to no choice at all, costing you leads.",
+      "kicker": "02"
+    },
+    {
+      "title": "Buried contact details destroy your leads.",
+      "body": "Forcing buyers to hunt through menus for a phone number or email breeds frustration. Friction makes people abandon your site before ever reaching out.",
+      "kicker": "03"
+    },
+    {
+      "title": "Run this five-second mobile test now.",
+      "body": "Open your homepage on your phone, hand it to a friend for five seconds, then take it back. If they guess your service wrong, rewrite your headline."
+    }
+  ]
+}
