@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "type": "education",
+  "format": "deep_dive",
+  "subject": "User behaviour",
+  "topic": "User behaviour",
+  "hook_style": "myth_bust",
+  "label": "WEBSITE SCANNING HABITS",
+  "caption_ig": "Your website visitors are not reading your paragraphs. They are scanning for answers, and if your text looks like a textbook, they will close the tab.\n\n#webdesign #smallbiz #websitetips #conversionrate #businessowner",
+  "caption_fb": "Most small-business owners write their website copy expecting visitors to read every word from start to finish. In reality, people scan pages looking for specific answers. If your text is locked inside dense paragraphs, potential clients will miss your best selling points. Try breaking your ideas into short lines with bold lead-ins so visitors can digest your message in seconds.",
+  "caption_li": "When business owners review their websites, they read every sentence. Potential clients do not.\n\nWebsite visitors scan pages looking for keywords and quick answers. Dense paragraphs get skipped, and important details get ignored.\n\nIf your website requires active effort to understand, you are likely losing enquiries to simpler competitors.\n\nHow do you currently test whether your website copy is easy to scan?",
+  "slides": [
+    {
+      "title": "Visitors do not read your website.",
+      "body": "They scan pages in seconds looking for specific answers. If your value proposition is buried inside a long paragraph, they will leave without reading it.",
+      "kicker": "WEBSITE SCANNING HABITS"
+    },
+    {
+      "title": "Dense paragraphs look like homework.",
+      "body": "When users see a solid block of text, they skip it entirely. If your main service description requires more than a glance to understand, you lose the lead."
+    },
+    {
+      "title": "Eyes lock onto bold text first.",
+      "body": "Scanners search for headings, lists, and highlighted keywords. If your formatting is flat, your most important selling points become invisible."
+    },
+    {
+      "title": "Put your main point in bold.",
+      "body": "Start your sentences with bold lead-in phrases. This lets fast readers grasp your offer instantly without needing to read every single word."
+    },
+    {
+      "title": "Test your page with a 3-second glance.",
+      "body": "Open your homepage and look away. If you cannot spot your core offer and a clear next step in three seconds, neither can your potential clients."
+    }
+  ]
+}
