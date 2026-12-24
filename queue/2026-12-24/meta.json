@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "type": "authority",
+  "format": "process",
+  "subject": "Business positioning",
+  "topic": "Business positioning",
+  "hook_style": "bold_claim",
+  "label": "BUSINESS POSITIONING",
+  "caption_ig": "If your website sounds like every competitor down the street, buyers use the only comparison metric left: price.\n\nSwap generic claims of quality for your exact process and turnaround times. Prove your value before sending a quote.\n\n#webdesign #smallbusiness #positioning #copywriting #businessstrategy",
+  "caption_fb": "When I audit small business websites, the biggest mistake I see is generic messaging. If your homepage headline could be pasted onto a competitor's site without changing a word, prospects treat you like a commodity. That is where price haggling begins. When you clearly state who you serve and show concrete proof of how you deliver, buyers stop comparing price tags.",
+  "caption_li": "If a homepage relies on broad language like 'trusted solutions for all your needs,' high-value clients often assume a lack of specialized expertise. This defaults the purchasing decision entirely to price.\n\nEffective positioning replaces price sensitivity with trust. When visitors see their specific problem defined alongside a precise methodology to solve it, fees become secondary.\n\nDoes your current website justify your pricing model, or does it invite line-item comparisons?",
+  "slides": [
+    {
+      "title": "Your homepage might be forcing buyers to price-shop",
+      "body": "If your headline works for any competitor in town, visitors have no reason to pick you except cost. Vague messaging turns premium services into commodities before you ever get a call.",
+      "kicker": "BUSINESS POSITIONING"
+    },
+    {
+      "title": "Ditch phrases like 'trusted solutions for all clients'",
+      "body": "Broad headlines push away qualified buyers. High-paying clients do not want a generalist; they leave to find a specialist who names their specific problem on the page."
+    },
+    {
+      "title": "Adjectives like 'reliable' do not justify higher fees",
+      "body": "Every competitor claims high quality. Buyers tune it out. Swap generic praise for hard facts: precise turnaround times, specialized machinery, clear guarantees, or a documented 4-step process."
+    },
+    {
+      "title": "Show buyers what waiting actually costs them",
+      "body": "If your homepage fails to highlight the risk of delay, prospects put off deciding. Frame your offer around avoided downtime, saved labor hours, or prevented costly mistakes."
+    },
+    {
+      "title": "Specific messaging stops price haggling before it starts",
+      "body": "When your website details exactly who you help and how you work, cheap clients self-select out. Serious prospects call ready to pay standard rates instead of asking for discounts."
+    }
+  ]
+}
