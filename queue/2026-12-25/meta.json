@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-25",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Web design",
+  "topic": "Web design",
+  "hook_style": "spot_it",
+  "label": "WEBSITE LAYOUT AUDIT",
+  "caption_ig": "A cluttered homepage layout costs you leads before visitors even read your copy. If everything on the page is bold, nothing stands out.\n\nFix your layout fast:\n\u2022 Enlarge your main headline\n\u2022 Space out crowded sections\n\u2022 Keep one primary button visible per view\n\n#webdesign #smallbusiness #conversionrate #websiteaudit #websitetips",
+  "caption_fb": "If your website visitors aren't converting, the issue might not be your offer\u2014it might be visual noise. When headlines, body text, and multiple buttons all use similar sizes and bright colors, the brain gets overwhelmed trying to figure out what matters first. Most visitors will just leave. You can clean up your site today by picking one main button per section, softening secondary text, and adding generous breathing room around your headline.",
+  "caption_li": "Visual hierarchy directly impacts how prospective clients evaluate your authority before they read a single line of copy.\n\nWhen layout elements compete for attention\u2014through equal text sizes or multiple high-contrast buttons\u2014decision fatigue sets in. Prospective buyers leave rather than work to navigate the clutter.\n\nTo improve homepage structure:\n1. Make primary headlines significantly larger than body copy.\n2. Isolate your main call to action with generous white space.\n3. Convert secondary options into plain text links.\n\nA clear visual path turns casual visitors into qualified leads.",
+  "slides": [
+    {
+      "title": "The 3-second squint test for your homepage",
+      "body": "Squint at your homepage. If your headline, image, and main button blur into one flat block, visitors won't read it. They leave because deciding where to look takes too much effort.",
+      "kicker": "WEBSITE LAYOUT AUDIT"
+    },
+    {
+      "title": "Same-size text kills your conversion rate",
+      "body": "If your subheadline is almost as big as your main title, neither gets read. Your primary headline must be significantly larger than surrounding body text to force a clear visual order.",
+      "kicker": "01"
+    },
+    {
+      "title": "Zero padding makes premium services look cheap",
+      "body": "Text touching screen borders or image edges signals an amateur layout. Adding clean white space around text blocks instantly makes your business look established and worth professional rates.",
+      "kicker": "02"
+    },
+    {
+      "title": "Two primary buttons on one screen split clicks",
+      "body": "Offering 'Book a Call' and 'Download Pricing' in identical bright colors creates decision fatigue. Keep one solid button for your main goal, and turn secondary options into subtle text links.",
+      "kicker": "03"
+    },
+    {
+      "title": "Isolate your main button with blank space",
+      "body": "Surround your primary call-to-action button with generous empty space. Removing nearby icons, badges, and extra text blocks forces the visitor's eye straight to the next step."
+    }
+  ]
+}
