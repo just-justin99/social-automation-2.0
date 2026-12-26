@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "type": "education",
+  "format": "before_after",
+  "subject": "AEO",
+  "topic": "AEO",
+  "hook_style": "hidden_cost",
+  "label": "AI SEARCH VISIBILITY",
+  "caption_ig": "If your website text is full of broad marketing fluff, AI search engines won't recommend you. Swipe to see exact before-and-after rewrites that get your business cited by ChatGPT and Google AI Overviews.\n\n#seo #smallbusinessowner #websiteadvice #contentstrategy #aieffect #localseo",
+  "caption_fb": "More buyers are asking ChatGPT and Google AI Summaries for local business recommendations instead of clicking standard search links.\n\nThe problem? AI assistants don't interpret vague phrases like 'affordable rates' or 'tailored services'. They scrape websites for explicit facts and direct Q&A formats.\n\nIf you don't state exact services, starting prices, and service areas clearly, AI tools will cite competitors who do. Adding a simple 3-question FAQ to your main pages is often all it takes to start showing up.",
+  "caption_li": "AI search visibility is quickly becoming a structural copy problem rather than a keyword problem.\n\nWhen prospective clients prompt tools like ChatGPT or Google AI for vendor recommendations, the AI extracts concise, factual statements. Pages dominated by generic marketing language are routinely passed over.\n\nTo ensure your company is cited in AI-generated answers, format your core information\u2014pricing baselines, service scope, and geographic reach\u2014into explicit question-and-answer pairs.\n\nUpdating service pages with clear, factual FAQ blocks is a high-leverage change you can implement immediately.",
+  "slides": [
+    {
+      "title": "ChatGPT is skipping your website right now.",
+      "body": "When buyers ask ChatGPT or Google AI for local recommendations, AI skips vague slogans like 'custom solutions'. If your text isn't explicit, AI recommends your competitor instead.",
+      "kicker": "AI SEARCH VISIBILITY"
+    },
+    {
+      "title": "AI ignores paragraphs. It looks for Q&As.",
+      "body": "Before: 'We offer full-service plumbing solutions tailored to your property.'\nAfter: 'Q: Do you offer emergency plumbing?\nA: Yes, we provide 24/7 emergency repair.'\nWhy it works: AI extracts structured Q&A formats first."
+    },
+    {
+      "title": "Hiding your prices means AI skips your site.",
+      "body": "Before: 'Our pricing is competitive and depends on scope.'\nAfter: 'Q: How much is an audit?\nA: Audits start at \u00a3500.'\nWhy it works: AI scrapers pull explicit numbers and facts, ignoring vague marketing words."
+    },
+    {
+      "title": "Fix this today: add a 3-question FAQ.",
+      "body": "Add a 3-question FAQ to your main service pages. Use exact phrases buyers search for. State your services, prices, and locations in plain facts so AI can quote you directly."
+    }
+  ]
+}
