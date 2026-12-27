@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-27",
+  "type": "education",
+  "format": "list",
+  "subject": "Client education",
+  "topic": "Client education",
+  "hook_style": "myth_bust",
+  "label": "HIRING A DESIGNER",
+  "caption_ig": "Pretty design won't save vague positioning. If your website visitors leave without buying, the layout is rarely the problem\u2014the clarity is.\n\nBefore hiring a web designer, get your copy and sales objections locked down. Save this post for your next site overhaul.\n\n#webdesign #websitecopy #conversionrate #smallbusiness #b2bmarketing",
+  "caption_fb": "Most business owners hire a web designer when sales slow down, expecting a new look to bring in leads. But if your message is unclear, a redesign just makes that confusion look more expensive. Before you start a project, write your text first and gather the top three objections you hear on sales calls. Passing those real insights to your designer ensures your new site actually closes deals instead of just looking nice.",
+  "caption_li": "A website redesign cannot fix an unclear core offer.\n\nWhen conversion rates drop, the instinct is often to refresh the visuals. However, visual design only enhances the message you provide. If the copy relies on placeholder text or vague audience targets, the new layout will suffer from the same issues as the old one.\n\nPreparing your primary buyer profile, finalized copy, and real sales objections prior to kickoff ensures a faster project timeline and a measurable impact on conversion.",
+  "slides": [
+    {
+      "title": "A redesign won't fix an unclear offer.",
+      "body": "If visitors can't tell what you sell within five seconds, a sleek layout just makes confusion look expensive. You will spend thousands only to keep the exact same bounce rate.",
+      "kicker": "HIRING A DESIGNER"
+    },
+    {
+      "title": "1. Pick one specific buyer before kickoff.",
+      "body": "Telling your designer your audience is 'small businesses' leads to generic text and stock photos. Name one exact customer type so the page addresses their specific hesitations.",
+      "kicker": "01"
+    },
+    {
+      "title": "2. Write your copy before layout work begins.",
+      "body": "Designing around fake placeholder text forces your real message into awkward boxes later. When copy is shoehorned into fixed layouts, critical pricing or process details get buried.",
+      "kicker": "02"
+    },
+    {
+      "title": "3. Turn sales objections into design sections.",
+      "body": "List the top 3 doubts prospects raise on sales calls\u2014like timeline or implementation effort. Hand these to your designer so they can build sections that answer hesitations automatically.",
+      "kicker": "03"
+    },
+    {
+      "title": "What to hand your designer on Day 1:",
+      "body": "1. One primary buyer profile\n2. Finalized, real page text\n3. Top 3 sales objections\n\nGet these ready first, or you will pay thousands to restyle an offer that still doesn't sell."
+    }
+  ]
+}
