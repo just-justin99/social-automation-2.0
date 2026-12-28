@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-28",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Brand strategy",
+  "topic": "Brand strategy",
+  "hook_style": "spot_it",
+  "label": "BRAND POSITIONING",
+  "caption_ig": "If your site copy could sit on your competitor\u2019s homepage, you\u2019re losing sales to whoever is cheapest. Stop hiding behind generic words like \"quality\" and \"care.\" Give buyers a real reason to pick you.\n\n#brandstrategy #copywriting #smallbusiness #webdesign #positioning",
+  "caption_fb": "Here is a quick test for your website: copy your homepage text and paste it onto your biggest competitor's site. Does it still make sense? If yes, your messaging is costing you money. When your site relies on vague promises like great customer service, prospective clients cannot tell why you are worth more than a cheaper alternative. They default to comparing prices. To fix this, change your main headline today so it clearly states who you help and the exact problem you solve.",
+  "caption_li": "When a website relies on generic statements like \"quality craftsmanship\" or \"dedicated service,\" it forces prospects to judge the business on price alone.\n\nHigh-value buyers rarely look for generalists. They seek specialists who clearly understand their specific challenges and demonstrate how they solve them.\n\nIf your website copy could comfortably sit on your competitor's homepage, your positioning is diluted. Differentiating your messaging is the fastest way to protect your margins and reduce price sensitivity during sales calls.",
+  "slides": [
+    {
+      "title": "Swap your business name with your competitor's site.",
+      "body": "If your homepage copy still makes sense on their website, you have zero positioning. If you sound identical to your rivals, prospects default to comparing you strictly on price.",
+      "kicker": "BRAND POSITIONING"
+    },
+    {
+      "title": "\"Great service\" and \"quality work\" mean nothing to buyers.",
+      "body": "Every business promises \"quality\" and \"reliability.\" Because those are baseline expectations, using them as your main pitch tells prospective clients you have no unique advantages to offer.",
+      "kicker": "01"
+    },
+    {
+      "title": "Listing ten services makes you look like a generalist.",
+      "body": "When you try to appeal to everyone, high-value clients back away. They prefer hiring a specialist who solves their exact headache, even if that specialist charges twice your rate.",
+      "kicker": "02"
+    },
+    {
+      "title": "Premium prices fail on a DIY site design.",
+      "body": "Quoting high-end rates on a website that looks thrown together creates instant skepticism. Prospects will not tell you your site looks cheap\u2014they will just push for a discount or ghost your pitch.",
+      "kicker": "03"
+    },
+    {
+      "title": "Rewrite your hero section using this simple formula.",
+      "body": "Replace generic slogans with: \"We help [target client] get [specific outcome] without [main frustration].\" Visitors immediately see your exact value, eliminating low-ball price negotiations upfront."
+    }
+  ]
+}
