@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "type": "education",
+  "format": "before_after",
+  "subject": "SEO",
+  "topic": "SEO",
+  "hook_style": "spot_it",
+  "label": "LOCAL SEARCH BASICS",
+  "caption_ig": "Hover over your browser tab. Does it just say \"Home\"? If so, Google doesn't know what you sell or where you are located. Change your title tags to include your city and core service to start showing up in local searches.\n\n#localseo #smallbusinesstips #websiteseo #googlemybusiness #localbusiness",
+  "caption_fb": "If you open your website right now and look at the text in the top browser tab, what does it say?\n\nIf it simply reads \"Home\" or your business name, you are leaving local Google searches on the table.\n\nGoogle uses page titles as a primary signal to figure out what services you offer and where you offer them. Updating labels like \"Home\" or \"Services\" to include your actual service and city takes five minutes in Wix, Squarespace, or WordPress, and makes an immediate difference in how Google sees your site.",
+  "caption_li": "A surprising number of small business websites fail a basic search test before a potential client even reads the page.\n\nWhen Google crawls your site, the page title displayed in the browser tab is one of its primary context signals. Titles like \"Home\" or \"Services\" offer zero context about your industry or location.\n\nBy replacing generic page titles with your core offering and geographic area (e.g., \"Commercial Roof Repair | Austin, TX\"), you align your site directly with high-intent local search queries.\n\nTake a moment to check your website's main tabs today.",
+  "slides": [
+    {
+      "title": "Hover over your browser tab right now.",
+      "body": "If it just says \"Home\" or your business name, you are invisible to nearby clients searching Google for your specific service. Here is the exact fix.",
+      "kicker": "LOCAL SEARCH BASICS"
+    },
+    {
+      "title": "Fix your homepage title tag first.",
+      "body": "Bad: \"Home - Smith Consulting\"\n\nGood: \"Small Business Tax Accountant in Denver | Smith Consulting\"\n\nGoogle relies heavily on title tags to match your website with people searching for local providers."
+    },
+    {
+      "title": "Your \"Services\" tab is wasting local traffic.",
+      "body": "Bad: \"Services - What We Do\"\n\nGood: \"Commercial Roof Repair & Maintenance | Austin, TX\"\n\nNobody searches for \"Services\". They search for specific jobs in their city. Rename the page title to match."
+    },
+    {
+      "title": "Check your three main pages today.",
+      "body": "Open your Home, Services, and Contact pages in separate tabs. If your city and primary service are missing from the browser text, update your SEO page titles in WordPress, Squarespace, or Wix immediately."
+    }
+  ]
+}
