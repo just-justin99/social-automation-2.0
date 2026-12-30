@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "type": "authority",
+  "format": "process",
+  "subject": "Conversion",
+  "topic": "Conversion",
+  "hook_style": "hidden_cost",
+  "label": "CONVERSION AUDIT",
+  "caption_ig": "Your website might not need a $5,000 redesign to get more leads.\n\nMost ready-to-buy prospects leave right at the contact page because of tiny, unnoticed friction points. Vague 'Submit' buttons, long forms, and reviews buried on a separate page ruin conversion rates.\n\nFix the final 10 seconds of your user journey first.\n\n#webdesign #smallbusiness #conversionrate #cro #uxdesign #leadgeneration",
+  "caption_fb": "If your website gets steady traffic but your inbox stays quiet, your design or pricing probably isn't the problem. The issue is usually happening in the final 10 seconds right before someone submits your contact form.\n\nWhen people reach your form, small doubts creep in:\n- Does 'Submit' mean I'm committing to buy something right now?\n- Why do they need my full address just for a basic quote?\n- Is this company actually reliable?\n\nIf you don't address those quick doubts directly next to your contact button, prospects bounce. Before paying for a full website overhaul, try shortening your forms and updating your button copy.\n\nHave you tested your own contact form on a phone recently?",
+  "caption_li": "When evaluating why a business website isn't converting steady traffic into inquiries, the problem is rarely aesthetic. It is almost always friction at the final touchpoint.\n\nHigh-intent prospects leave for three specific reasons right before reaching out:\n\n1. Ambiguous CTA Text: 'Submit' creates hesitation. Specific outcomes like 'Get your 24-hour quote' eliminate uncertainty.\n2. Excessive Form Fields: Demanding address details or budget estimates upfront creates friction before trust is established.\n3. Misplaced Social Proof: Testimonials buried on a dedicated review page do not reassure a buyer hesitating at the contact form.\n\nBefore committing budget to a complete redesign, audit the final ten seconds of your user experience.",
+  "slides": [
+    {
+      "title": "Your site is quietly losing ready-to-buy clients.",
+      "body": "Most lost leads don't leave because of your pricing or layout. They leave in the final 10 seconds because your contact page creates micro-doubts you didn't notice.",
+      "kicker": "CONVERSION AUDIT"
+    },
+    {
+      "title": "'Submit' buttons make people hesitate to click.",
+      "body": "Generic labels leave visitors guessing what happens next. Replace 'Submit' or 'Send' with explicit outcomes like 'Get your 24-hour quote' so prospects feel safe taking action."
+    },
+    {
+      "title": "Isolating testimonials on a 'Reviews' page wastes them.",
+      "body": "Visitors rarely navigate to dedicated testimonial pages right before buying. Place a one-line client quote directly above or beside your contact form where hesitation actually happens."
+    },
+    {
+      "title": "Asking for budget upfront kills form completion rates.",
+      "body": "Every extra field creates friction. Requiring full addresses, phone numbers, or estimated budgets before you've built rapport causes qualified leads to close the tab."
+    },
+    {
+      "title": "Don't pay for a redesign to fix a form.",
+      "body": "If traffic is steady but your inbox is dead, your design isn't broken\u2014your final step is. Fix your button text, trim form fields, and add reassurance today."
+    }
+  ]
+}
