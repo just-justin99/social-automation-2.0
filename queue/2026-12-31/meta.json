@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "type": "education",
+  "format": "spot_the_problem",
+  "subject": "Branding",
+  "topic": "Branding",
+  "hook_style": "bold_claim",
+  "label": "BRAND PERCEPTION",
+  "caption_ig": "Your design is either justifying your rates or forcing you to discount. When your visuals look amateur, high-paying buyers leave before reading your copy.\n\nSwipe through to see where visual friction is killing your deals.\n\n#smallbusinessowner #brandidentity #webdesign #positioning #salesstrategy",
+  "caption_fb": "Have you ever received a high proposal, looked up the company online, and immediately felt second thoughts because their website looked outdated? The exact same thing happens to your prospects when your visuals do not match your actual quality. DIY graphics and mismatched fonts create silent doubt in a buyer's mind. Take ten minutes today to compare your website side by side with your top competitors. Does your current online presence justify the prices you want to charge?",
+  "caption_li": "Visual design serves as a proxy for operational quality in B2B sales. When prospective clients evaluate service providers, visual inconsistency signals carelessness. If your proposal decks, website, and digital touchpoints lack cohesion, buyers use that perceived gap to negotiate down your pricing or choose a competitor. Aligning your visual identity removes silent friction from your pipeline. Does your current digital footprint support your target margins?",
+  "slides": [
+    {
+      "title": "Cheap visuals cost you high-margin clients.",
+      "body": "When high-paying clients land on a site built with generic templates or stock photos, they assume your service is entry-level too. They leave without reading your copy.",
+      "kicker": "BRAND PERCEPTION"
+    },
+    {
+      "title": "DIY graphics paired with premium quotes build doubt.",
+      "body": "Sending a $5,000 proposal with inconsistent typography or basic graphics makes buyers feel you are overcharging. Visual polish gives prospects permission to trust your price tag.",
+      "kicker": "01"
+    },
+    {
+      "title": "Inconsistent branding slows down your sales cycle.",
+      "body": "If your Instagram, website, and PDF proposals look like three different companies, leads hesitate. Visual confusion forces buyers to second-guess your legitimacy, stalling deals.",
+      "kicker": "02"
+    },
+    {
+      "title": "Corporate templates destroy warm, high-touch services.",
+      "body": "Stiff, cold design templates paired with friendly, conversational copy create subconscious friction. If your site looks like an offshore enterprise, your personal sales calls feel like a bait-and-switch.",
+      "kicker": "03"
+    },
+    {
+      "title": "Run the 10-second competitor comparison test.",
+      "body": "Screenshot your homepage next to your top three competitors. If theirs looks refined and yours looks dated, prospects will assume they are the safer, more competent choice."
+    }
+  ]
+}
