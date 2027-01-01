@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "type": "education",
+  "format": "before_after",
+  "subject": "AEO",
+  "topic": "AEO",
+  "hook_style": "question",
+  "label": "AI SEARCH SETUP",
+  "caption_ig": "AI search engines like ChatGPT and Google AI Overviews don't read your site like a human does. They look for direct facts to answer quick questions.\n\nIf your site is full of vague marketing speak, you're missing out on AI-driven referrals. Swipe to see how a simple text tweak fixes this.\n\n#seo #smallbusinessowner #webdesign #chatgpt #contentstrategy",
+  "caption_fb": "More buyers are asking AI tools like ChatGPT or Google AI Overviews for local business recommendations. The problem? If your website relies on heavy marketing jargon like 'comprehensive solutions' instead of stating exact services, AI engines skip over your pages.\n\nThe fix is simple: add a short Q&A section to your main service pages. Stating your location, specific services, and typical project timelines clearly makes it easy for AI to cite your business and for human visitors to book.",
+  "caption_li": "Generative AI search is changing how potential clients discover local services. AI assistants do not browse websites for inspiration\u2014they extract specific data points to fulfill exact user prompts.\n\nWhen service pages lack concrete details like specific offerings, service areas, or pricing structures, AI models struggle to match your company to relevant search queries.\n\nStructuring key service pages with direct, plain-language Q&As ensures your business remains visible as AI-driven search becomes the norm.",
+  "slides": [
+    {
+      "title": "Why ChatGPT skips your website for local recommendations",
+      "body": "AI tools do not guess what you do. If your website says 'flexible home solutions' instead of 'kitchen remodelers in Austin', AI cannot confidently recommend you when someone asks for a local specialist.",
+      "kicker": "AI SEARCH SETUP"
+    },
+    {
+      "title": "Replace vague fluff with Q&A blocks AI quotes",
+      "body": "Before: 'We deliver bespoke garden transformations.'\n\nAfter: 'Q: Do you install composite decking? A: Yes, we install composite decking in Bristol.'\n\nWhy: AI extracts direct facts, not generic marketing promises."
+    },
+    {
+      "title": "Add missing facts that AI search filters for",
+      "body": "Before: 'Contact us for transparent rates.'\n\nAfter: 'Q: What is your minimum project cost? A: Our interior design packages start at $1,500.'\n\nWhy: AI engines skip pages that hide basic service details."
+    },
+    {
+      "title": "The 5-minute text fix for service pages",
+      "body": "Add a simple FAQ section to your service pages. Turn client questions into subheadings and answer them in 1 to 2 plain sentences. Clear text helps both AI models and human buyers."
+    }
+  ]
+}
